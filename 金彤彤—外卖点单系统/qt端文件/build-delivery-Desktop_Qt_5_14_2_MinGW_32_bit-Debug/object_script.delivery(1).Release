@@ -1,0 +1,16 @@
+release/deliveriman.o
+release/enroll.o
+release/guanli.o
+release/main.o
+release/order.o
+release/trader.o
+release/usercil.o
+release/widget.o
+release/qrc_picture.o
+release/moc_deliveriman.o
+release/moc_enroll.o
+release/moc_guanli.o
+release/moc_order.o
+release/moc_trader.o
+release/moc_usercil.o
+release/moc_widget.o

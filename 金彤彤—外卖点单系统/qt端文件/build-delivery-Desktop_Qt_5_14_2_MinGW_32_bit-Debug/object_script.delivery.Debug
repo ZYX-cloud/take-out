@@ -1,0 +1,16 @@
+debug/deliveriman.o
+debug/enroll.o
+debug/guanli.o
+debug/main.o
+debug/order.o
+debug/trader.o
+debug/usercil.o
+debug/widget.o
+debug/qrc_picture.o
+debug/moc_deliveriman.o
+debug/moc_enroll.o
+debug/moc_guanli.o
+debug/moc_order.o
+debug/moc_trader.o
+debug/moc_usercil.o
+debug/moc_widget.o

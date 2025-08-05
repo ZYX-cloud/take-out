@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>pictrue/cancel.png</file>
+        <file>pictrue/login.png</file>
+        <file>pictrue/logo.png</file>
+        <file>pictrue/OIP-C.jpg</file>
+        <file>pictrue/passwd.jpg</file>
+        <file>pictrue/qq.gif</file>
+        <file>pictrue/qq.png</file>
+        <file>pictrue/qq2.gif</file>
+        <file>pictrue/userName.jpg</file>
+        <file>pictrue/wodepeizhenshi.png</file>
+        <file>pictrue/zz.gif</file>
+    </qresource>
+</RCC>
